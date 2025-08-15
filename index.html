@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Prince Foundation - Empower the Girl Child</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #f4f6fc;
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0052d4, #4364f7, #6fb1fc);
+      color: white;
+      padding: 60px 20px 40px;
+      text-align: center;
+      animation: fadeInDown 1s ease-out;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.8em;
+      font-weight: 700;
+    }
+
+    header p {
+      margin: 10px 0 0;
+      font-size: 1.2em;
+      opacity: 0.9;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 30px 20px;
+      background: white;
+      box-shadow: 0 15px 25px rgba(0, 0, 0, 0.08);
+      margin-top: -30px;
+      border-radius: 12px;
+      animation: fadeInUp 1.2s ease-in-out;
+    }
+
+    .flyer {
+      text-align: center;
+    }
+
+    .flyer img {
+      width: 100%;
+      max-width: 700px;
+      border-radius: 12px;
+      margin-bottom: 30px;
+      transition: transform 0.3s ease;
+    }
+
+    .flyer img:hover {
+      transform: scale(1.02);
+    }
+
+    .story {
+      font-size: 1.1em;
+      line-height: 1.9;
+      margin-bottom: 40px;
+      text-align: justify;
+    }
+
+    .donation-box {
+      padding: 25px;
+      background: linear-gradient(120deg, #e0f7e9, #f2fff9);
+      border-left: 6px solid #28a745;
+      border-radius: 10px;
+      margin-bottom: 35px;
+      transition: box-shadow 0.3s ease;
+    }
+
+    .donation-box:hover {
+      box-shadow: 0 5px 15px rgba(40, 167, 69, 0.2);
+    }
+
+    .donation-box h3 {
+      color: #1e7e34;
+      margin-top: 0;
+    }
+
+    .bank-details {
+      font-size: 1.05em;
+      margin: 10px 0;
+      line-height: 1.7;
+    }
+
+    .progress-section {
+      margin-top: 25px;
+    }
+
+    .progress-label {
+      font-weight: 600;
+      margin-bottom: 5px;
+    }
+
+    .progress-container {
+      background-color: #e0e0e0;
+      border-radius: 50px;
+      overflow: hidden;
+      height: 25px;
+      margin-bottom: 10px;
+    }
+
+    .progress-bar {
+      background-color: #28a745;
+      height: 100%;
+      width: 0;
+      text-align: center;
+      color: white;
+      font-weight: bold;
+      line-height: 25px;
+      transition: width 1.5s ease-in-out;
+    }
+
+    .progress-stats {
+      font-size: 0.95em;
+      color: #555;
+    }
+
+    .qr-code {
+      text-align: center;
+      margin: 30px 0;
+    }
+
+    .qr-code img {
+      width: 200px;
+      border: 4px solid #007bff;
+      border-radius: 10px;
+      background: white;
+      padding: 5px;
+      transition: transform 0.3s ease;
+    }
+
+    .qr-code img:hover {
+      transform: scale(1.05);
+    }
+
+    .share-buttons {
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .share-buttons a {
+      display: inline-block;
+      margin: 10px;
+      padding: 12px 20px;
+      border-radius: 50px;
+      color: white;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+
+    .facebook {
+      background-color: #3b5998;
+    }
+
+    .facebook:hover {
+      background-color: #2d4373;
+    }
+
+    .whatsapp {
+      background-color: #25d366;
+    }
+
+    .whatsapp:hover {
+      background-color: #1ebe5d;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #f8f9fa;
+      font-size: 0.9em;
+      color: #666;
+      margin-top: 60px;
+    }
+
+    @keyframes fadeInDown {
+      from {
+        opacity: 0;
+        transform: translateY(-30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media screen and (max-width: 600px) {
+      header h1 {
+        font-size: 2em;
+      }
+
+      .story {
+        font-size: 1em;
+      }
+
+      .donation-box {
+        font-size: 0.95em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Prince_Foundation</h1>
+  <p>Empowering the Girl Child Through Education</p>
+</header>
+
+<div class="container">
+
+  <div class="flyer">
+    <img src="foundation-flyer.jpg" alt="Foundation Flyer" />
+  </div>
+
+  <div class="story">
+    <p>
+      At <strong>Prince_Foundation</strong>, we believe that <em>education is a right, not a privilege</em>. Yet, millions of young girls in underserved communities remain out of school due to poverty, cultural bias, and lack of resources.
+    </p>
+    <p>
+      This fundraising campaign is dedicated to <strong>empowering the girl child</strong> through access to quality education — providing uniforms, learning materials, and mentorship support. With your help, we can change a girl's story and give her the opportunity to dream, learn, and lead.
+    </p>
+    <p>
+      Every dollar you give brings us closer to a world where no girl is left behind. Join us in building futures!
+    </p>
+  </div>
+
+  <div class="donation-box">
+    <h3>💳 Donate via USD Bank Transfer</h3>
+    <div class="bank-details">
+      <strong>Account Holder:</strong> David Ochai<br>
+      <strong>Account Number:</strong> 217021195423<br>
+      <strong>Bank Name:</strong> Lead Bank<br>
+      <strong>Account Type:</strong> Checking<br>
+      <strong>Country Code:</strong> US<br>
+      <strong>ACH Routing:</strong> 101019644<br>
+      <strong>Wire Routing:</strong> 101019644<br>
+      <strong>Bank Address:</strong> 1801 Main St., Kansas City, MO 64108
+    </div>
+
+    <!-- PROGRESS BAR SECTION -->
+    <div class="progress-section" data-goal="5000" data-raised="0">
+      <div class="progress-label">📊 Fundraising Progress</div>
+      <div class="progress-container">
+        <div class="progress-bar" id="progress-bar">0%</div>
+      </div>
+      <div class="progress-stats" id="progress-stats"></div>
+    </div>
+  </div>
+
+  <div class="qr-code">
+    <p><strong>Or Scan to Donate:</strong></p>
+    <img src="qr-code.png" alt="QR Code" />
+  </div>
+
+  <div class="share-buttons">
+    <a class="facebook" href="https://www.facebook.com/sharer/sharer.php?u=https://your-donation-page-link.com" target="_blank">Share on Facebook</a>
+    <a class="whatsapp" href="https://wa.me/?text=Support%20the%20Girl%20Child%20with%20Prince_Foundation%20https://your-donation-page-link.com" target="_blank">Share on WhatsApp</a>
+  </div>
+
+</div>
+
+<footer>
+  &copy; 2025 Prince_Foundation. All rights reserved. | Contact: princefoundation@example.com
+</footer>
+
+<script>
+  window.addEventListener('DOMContentLoaded', () => {
+    const section = document.querySelector('.progress-section');
+    const goal = parseInt(section.dataset.goal);
+    const raised = parseInt(section.dataset.raised);
+    const percent = Math.min(Math.round((raised / goal) * 100), 100);
+
+    const bar = document.getElementById('progress-bar');
+    const stats = document.getElementById('progress-stats');
+
+    bar.style.width = percent + '%';
+    bar.textContent = percent + '%';
+
+    stats.textContent = `$${raised.toLocaleString()} raised of $${goal.toLocaleString()} goal`;
+  });
+</script>
+
+</body>
+</html>
